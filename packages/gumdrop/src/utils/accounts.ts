@@ -1,12 +1,12 @@
-import * as anchor from '@project-serum/anchor';
-import { Connection, PublicKey } from '@solana/web3.js';
+import * as trezoa from '@trezoa-serum/trezoa';
+import { Connection, PublicKey } from '@trezoa/web3.js';
 import {
   AccountLayout,
   MintInfo,
   MintLayout,
   Token,
   TOKEN_PROGRAM_ID,
-} from '@solana/spl-token';
+} from '@trezoa/tpl-token';
 import BN from 'bn.js';
 
 import {
@@ -83,14 +83,14 @@ export const getATAChecked = async (
 };
 
 export const fetchCoder = async (
-  address: anchor.Address,
+  address: trezoa.Address,
   connection: Connection,
-): Promise<anchor.Coder | null> => {
-  const idl = await anchor.Program.fetchIdl(address, {
+): Promise<trezoa.Coder | null> => {
+  const idl = await trezoa.Program.fetchIdl(address, {
     connection: connection,
-  } as anchor.Provider);
+  } as trezoa.Provider);
   if (!idl) return null;
-  return new anchor.Coder(idl);
+  return new trezoa.Coder(idl);
 };
 
 export const getCandyConfig = async (

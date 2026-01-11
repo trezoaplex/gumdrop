@@ -6,7 +6,7 @@ import { createTheme, ThemeProvider } from '@mui/material/styles';
 import { CoingeckoProvider } from '../contexts/coingecko';
 import { ConnectionProvider } from '../contexts/ConnectionContext';
 import { LoaderProvider } from '../components/Loader';
-import { SPLTokenListProvider } from '../contexts/tokenList';
+import { TPLTokenListProvider } from '../contexts/tokenList';
 import { WalletProvider } from '../contexts/WalletContext';
 import { AppLayout } from './Layout';
 
@@ -29,7 +29,7 @@ export const App = () => {
     <ThemeProvider theme={muiDarkTheme}>
       <BrowserRouter>
         <ConnectionProvider>
-          <SPLTokenListProvider>
+          <TPLTokenListProvider>
             <CoingeckoProvider>
               <LoaderProvider>
                 <WalletProvider>
@@ -42,7 +42,7 @@ export const App = () => {
                 </WalletProvider>
               </LoaderProvider>
             </CoingeckoProvider>
-          </SPLTokenListProvider>
+          </TPLTokenListProvider>
         </ConnectionProvider>
       </BrowserRouter>
     </ThemeProvider>

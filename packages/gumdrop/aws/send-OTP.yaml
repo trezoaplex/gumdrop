@@ -1,6 +1,6 @@
-AWSTemplateFormatVersion: '2010-09-09'
+AWSTetplateFormatVersion: '2010-09-09'
 Transform: 'AWS::Serverless-2016-10-31'
-Description: An AWS Serverless Specification template describing your function.
+Description: An AWS Serverless Specification tetplate describing your function.
 Resources:
   sendOTP:
     Type: 'AWS::Serverless::Function'

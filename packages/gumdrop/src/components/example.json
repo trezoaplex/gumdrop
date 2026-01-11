@@ -1,10 +1,10 @@
 [
   {
-    "handle": "alice@solana.com",
+    "handle": "alice@trezoa.com",
     "amount": 1500000000
   },
   {
-    "handle": "bob@solana.com",
+    "handle": "bob@trezoa.com",
     "amount": 1500000000
   }
 ]

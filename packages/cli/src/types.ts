@@ -1,5 +1,5 @@
-import { BN } from '@project-serum/anchor';
-import { PublicKey } from '@solana/web3.js';
+import { BN } from '@trezoa-serum/trezoa';
+import { PublicKey } from '@trezoa/web3.js';
 
 export enum MetadataKey {
   Uninitialized = 0,

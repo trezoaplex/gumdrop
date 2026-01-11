@@ -11,7 +11,7 @@ export const About = () => {
   const summary = (
     <Stack spacing={1}>
       <div>
-        The Gumdrop program leverages the Solana blockchain and merkle trees to
+        The Gumdrop program leverages the Trezoa blockchain and merkle trees to
         facilitate airdrops to a large number of whitelisted users at a low cost
         to creators.
       </div>
@@ -22,7 +22,7 @@ export const About = () => {
         Simultaneously, capitalization of these assets should not incur undue
         costs or operational overhead to the creators. There are several ways to
         achieve such a setup and Gumdrop offers one that integrates with
-        existing Solana and Metaplex ecosystem programs.
+        existing Trezoa and Trezoaplex ecosystem programs.
       </div>
 
       <div>
@@ -43,7 +43,7 @@ export const About = () => {
         >
           Uniswap
         </a>{' '}
-        and ported to Solana by{WHITESPACE}
+        and ported to Trezoa by{WHITESPACE}
         <a
           href="https://github.com/saber-hq/merkle-distributor"
           target="_blank"
@@ -73,7 +73,7 @@ export const About = () => {
           target="_blank"
           rel="noreferrer"
         >
-          Metaplex Docs
+          Trezoaplex Docs
         </a>
       </div>
 

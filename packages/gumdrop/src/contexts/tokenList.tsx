@@ -1,12 +1,12 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import { useConnectionConfig } from '../contexts/ConnectionContext';
-import { TokenInfo, TokenListContainer } from '@solana/spl-token-registry';
-import { WRAPPED_SOL_MINT } from '@project-serum/serum/lib/token-instructions';
+import { TokenInfo, TokenListContainer } from '@trezoa/tpl-token-registry';
+import { WRAPPED_SOL_MINT } from '@trezoa-serum/serum/lib/token-instructions';
 
-// Tag in the spl-token-registry for sollet wrapped tokens.
+// Tag in the tpl-token-registry for sollet wrapped tokens.
 export const SPL_REGISTRY_SOLLET_TAG = 'wrapped-sollet';
 
-// Tag in the spl-token-registry for wormhole wrapped tokens.
+// Tag in the tpl-token-registry for wormhole wrapped tokens.
 export const SPL_REGISTRY_WORM_TAG = 'wormhole';
 
 export interface TokenListContextState {
@@ -24,7 +24,7 @@ const TokenListContext = React.createContext<TokenListContextState | null>(
   null,
 );
 
-export function SPLTokenListProvider({
+export function TPLTokenListProvider({
   children = null,
 }: {
   children: React.ReactNode;
@@ -43,7 +43,7 @@ export function SPLTokenListProvider({
 
   const hasOtherTokens = !!process.env.NEXT_SPL_TOKEN_MINTS;
 
-  // Added tokenList to know in which currency the auction is (SOL or other SPL)
+  // Added tokenList to know in which currency the auction is (TRZ or other TPL)
   const subscribedTokens = tokenList
     ? tokenList
         .getList()

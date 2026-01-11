@@ -6,7 +6,7 @@ import {
   SimulatedTransactionResponse,
   Transaction,
   TransactionSignature,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { getUnixTs, sleep } from './various';
 import { DEFAULT_TIMEOUT } from './constants';
 import log from 'loglevel';

@@ -10,7 +10,7 @@ import {
   Transaction,
   TransactionInstruction,
   TransactionSignature,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import log from 'loglevel';
 
 import { sleep } from './common';
@@ -28,7 +28,7 @@ export const getUnixTs = () => {
 
 export const envFor = (connection: Connection): string => {
   const endpoint = (connection as any)._rpcEndpoint;
-  const regex = /https:\/\/api.([^.]*).solana.com/;
+  const regex = /https:\/\/api.([^.]*).trezoa.com/;
   const match = endpoint.match(regex);
   if (match && match[1]) {
     return match[1];
@@ -40,7 +40,7 @@ export const explorerLinkFor = (
   txid: TransactionSignature,
   connection: Connection,
 ): string => {
-  return `https://explorer.solana.com/tx/${txid}?cluster=${envFor(connection)}`;
+  return `https://explorer.trezoa.com/tx/${txid}?cluster=${envFor(connection)}`;
 };
 
 export const sendTransactionWithRetryWithKeypair = async (

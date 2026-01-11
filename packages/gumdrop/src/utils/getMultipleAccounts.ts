@@ -1,4 +1,4 @@
-import { AccountInfo } from '@solana/web3.js';
+import { AccountInfo } from '@trezoa/web3.js';
 import { chunks } from './common';
 
 export const getMultipleAccounts = async (

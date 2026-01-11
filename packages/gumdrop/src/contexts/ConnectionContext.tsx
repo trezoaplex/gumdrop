@@ -6,14 +6,14 @@ import {
   TransactionInstruction,
   Blockhash,
   FeeCalculator,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import React, { useContext, useEffect, useState } from 'react';
 import {
   TokenInfo,
   TokenListProvider,
   ENV as ChainId,
-} from '@solana/spl-token-registry';
-import { WalletNotConnectedError } from '@solana/wallet-adapter-base';
+} from '@trezoa/tpl-token-registry';
+import { WalletNotConnectedError } from '@trezoa/wallet-adapter-base';
 
 import { WalletSigner } from './WalletContext';
 import { useQuerySearch } from '../hooks/useQuerySearch';
@@ -36,12 +36,12 @@ export type Endpoint = {
 export const ENDPOINTS: Array<Endpoint> = [
   {
     name: 'mainnet-beta',
-    url: 'https://api.mainnet-beta.solana.com',
+    url: 'https://api.mainnet-beta.trezoa.com',
     chainId: ChainId.MainnetBeta,
   },
   {
     name: 'devnet',
-    url: 'https://api.devnet.solana.com/',
+    url: 'https://api.devnet.trezoa.com/',
     chainId: ChainId.Devnet,
   },
 ];
@@ -116,7 +116,7 @@ export function ConnectionProvider({ children }: { children: any }) {
     updateNetworkInLocalStorageIfNeeded();
   }, []);
 
-  // solana/web3.js closes its websocket connection when the subscription list
+  // trezoa/web3.js closes its websocket connection when the subscription list
   // is empty after opening for the first time, preventing subsequent
   // subscriptions from receiving responses.
   // This is a hack to prevent the list from ever being empty.
@@ -178,7 +178,7 @@ export const explorerLinkCForAddress = (
 ) => {
   return (
     <a
-      href={`https://explorer.solana.com/address/${key}?cluster=${envFor(
+      href={`https://explorer.trezoa.com/address/${key}?cluster=${envFor(
         connection,
       )}`}
       target="_blank"

@@ -1,9 +1,9 @@
-import { WalletError } from '@solana/wallet-adapter-base';
+import { WalletError } from '@trezoa/wallet-adapter-base';
 import {
   useWallet,
   WalletProvider as BaseWalletProvider,
   WalletContextState,
-} from '@solana/wallet-adapter-react';
+} from '@trezoa/wallet-adapter-react';
 import {
   getLedgerWallet,
   getMathWallet,
@@ -11,7 +11,7 @@ import {
   getSolflareWallet,
   getSolletWallet,
   getSolongWallet,
-} from '@solana/wallet-adapter-wallets';
+} from '@trezoa/wallet-adapter-wallets';
 import { Button } from 'antd';
 import React, {
   createContext,
@@ -24,7 +24,7 @@ import React, {
   useState,
 } from 'react';
 import { notify } from '../../utils/common';
-import { MetaplexModal } from '../../components/MetaplexModal';
+import { TrezoaplexModal } from '../../components/TrezoaplexModal';
 import { CollapsePanel } from '../../components/CollapsePanel';
 
 export interface WalletModalContextState {
@@ -50,7 +50,7 @@ export const WalletModal: FC = () => {
   const phatomWallet = useMemo(() => getPhantomWallet(), []);
 
   return (
-    <MetaplexModal title="Connect Wallet" visible={visible} onCancel={close}>
+    <TrezoaplexModal title="Connect Wallet" visible={visible} onCancel={close}>
       <span
         style={{
           color: 'rgba(255, 255, 255, 0.75)',
@@ -96,7 +96,7 @@ export const WalletModal: FC = () => {
           );
         })}
       </CollapsePanel>
-    </MetaplexModal>
+    </TrezoaplexModal>
   );
 };
 

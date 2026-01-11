@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 
 import { Button, Modal } from 'antd';
 import { MenuOutlined } from '@ant-design/icons';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 
 import closeSvg from './close.svg';
 import {
@@ -46,7 +46,7 @@ export const LogoLink = () => {
   );
 };
 
-export const MetaplexMenu = () => {
+export const TrezoaplexMenu = () => {
   const { width } = useWindowDimensions();
   const [isModalVisible, setIsModalVisible] = React.useState<boolean>(false);
   const { connected } = useWallet();
@@ -123,7 +123,7 @@ export const MobileNavbar = () => {
     <div id="mobile-navbar">
       <LogoLink />
       <div className="mobile-menu">
-        <MetaplexMenu />
+        <TrezoaplexMenu />
       </div>
     </div>
   );

@@ -18,7 +18,7 @@ import {
   TextField,
 } from '@mui/material';
 
-import { useAnchorWallet } from '@solana/wallet-adapter-react';
+import { useAnchorWallet } from '@trezoa/wallet-adapter-react';
 import {
   AccountMeta,
   Connection as RPCConnection,
@@ -31,17 +31,17 @@ import {
   SYSVAR_RENT_PUBKEY,
   Transaction,
   TransactionInstruction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import {
   AccountLayout,
   MintLayout,
   Token,
   TOKEN_PROGRAM_ID,
-} from '@solana/spl-token';
+} from '@trezoa/tpl-token';
 import { notify } from '../utils/notifications';
 import BN from 'bn.js';
 import * as bs58 from 'bs58';
-import * as anchor from '@project-serum/anchor';
+import * as trezoa from '@trezoa-serum/trezoa';
 
 import { useWindowDimensions } from './AppBar';
 import { CollapsePanel } from './CollapsePanel';
@@ -114,7 +114,7 @@ type ClaimInstructions = {
 };
 
 const buildMintClaim = async (
-  program: anchor.Program,
+  program: trezoa.Program,
   walletKey: PublicKey,
   distributorKey: PublicKey,
   distributorInfo: any,
@@ -229,8 +229,8 @@ const buildMintClaim = async (
 };
 
 const buildCandyClaim = async (
-  program: anchor.Program,
-  candyProgram: anchor.Program,
+  program: trezoa.Program,
+  candyProgram: trezoa.Program,
   walletKey: PublicKey,
   distributorKey: PublicKey,
   distributorInfo: any,
@@ -496,7 +496,7 @@ const createMintAndAccount = async (
 };
 
 const buildEditionClaim = async (
-  program: anchor.Program,
+  program: trezoa.Program,
   walletKey: PublicKey,
   distributorKey: PublicKey,
   distributorInfo: any,
@@ -624,7 +624,7 @@ const buildEditionClaim = async (
 };
 
 const fetchDistributor = async (
-  program: anchor.Program,
+  program: trezoa.Program,
   distributorStr: string,
 ) => {
   let key;
@@ -638,7 +638,7 @@ const fetchDistributor = async (
 };
 
 const fetchNeedsTemporalSigner = async (
-  program: anchor.Program,
+  program: trezoa.Program,
   distributorStr: string,
   indexStr: string,
   claimMethod: string,
@@ -678,8 +678,8 @@ type ClaimTransactions = {
 };
 
 type Programs = {
-  gumdrop: anchor.Program;
-  candyMachine: anchor.Program;
+  gumdrop: trezoa.Program;
+  candyMachine: trezoa.Program;
 };
 
 export const Claim = (props: RouteComponentProps<ClaimProps>) => {
@@ -695,24 +695,24 @@ export const Claim = (props: RouteComponentProps<ClaimProps>) => {
 
     const wrap = async () => {
       try {
-        const provider = new anchor.Provider(connection, wallet, {
+        const provider = new trezoa.Provider(connection, wallet, {
           preflightCommitment: 'recent',
         });
         const [gumdropIdl, candyIdl] = await Promise.all([
-          anchor.Program.fetchIdl(GUMDROP_DISTRIBUTOR_ID, provider),
-          anchor.Program.fetchIdl(CANDY_MACHINE_ID, provider),
+          trezoa.Program.fetchIdl(GUMDROP_DISTRIBUTOR_ID, provider),
+          trezoa.Program.fetchIdl(CANDY_MACHINE_ID, provider),
         ]);
 
         if (!gumdropIdl) throw new Error('Failed to fetch gumdrop IDL');
         if (!candyIdl) throw new Error('Failed to fetch candy machine IDL');
 
         setProgram({
-          gumdrop: new anchor.Program(
+          gumdrop: new trezoa.Program(
             gumdropIdl,
             GUMDROP_DISTRIBUTOR_ID,
             provider,
           ),
-          candyMachine: new anchor.Program(
+          candyMachine: new trezoa.Program(
             candyIdl,
             CANDY_MACHINE_ID,
             provider,

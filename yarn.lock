@@ -1475,7 +1475,7 @@
     "@babel/helper-module-transforms" "^7.16.7"
     "@babel/helpers" "^7.16.7"
     "@babel/parser" "^7.16.12"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.16.10"
     "@babel/types" "^7.16.8"
     convert-source-map "^1.7.0"
@@ -1574,7 +1574,7 @@
   integrity sha512-QfDfEnIUyyBSR3HtrtGECuZ6DAyCkYFp7GHl75vFtTnn6pjKeK0T1DB5lLkFvBea8MdaiUABx3osbgLyInoejA==
   dependencies:
     "@babel/helper-get-function-arity" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/types" "^7.16.7"
 
 "@babel/helper-get-function-arity@^7.16.7":
@@ -1612,10 +1612,10 @@
   dependencies:
     "@babel/helper-environment-visitor" "^7.16.7"
     "@babel/helper-module-imports" "^7.16.7"
-    "@babel/helper-simple-access" "^7.16.7"
+    "@babel/helper-sitple-access" "^7.16.7"
     "@babel/helper-split-export-declaration" "^7.16.7"
     "@babel/helper-validator-identifier" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.16.7"
     "@babel/types" "^7.16.7"
 
@@ -1651,9 +1651,9 @@
     "@babel/traverse" "^7.16.7"
     "@babel/types" "^7.16.7"
 
-"@babel/helper-simple-access@^7.16.7":
+"@babel/helper-sitple-access@^7.16.7":
   version "7.16.7"
-  resolved "https://registry.npmjs.org/@babel/helper-simple-access/-/helper-simple-access-7.16.7.tgz"
+  resolved "https://registry.npmjs.org/@babel/helper-sitple-access/-/helper-sitple-access-7.16.7.tgz"
   integrity sha512-ZIzHVyoeLMvXMN/vok/a4LWRy8G2v205mNP0XOuf9XRLyX5/u9CnVulUtDgUTama3lT+bf/UqucuZjqiGuTS1g==
   dependencies:
     "@babel/types" "^7.16.7"
@@ -1688,7 +1688,7 @@
   integrity sha512-8RpyRVIAW1RcDDGTA+GpPAwV22wXCfKOoM9bet6TLkGIFTkRQSkH1nMQ5Yet4MpoXe1ZwHPVtNasc2w0uZMqnw==
   dependencies:
     "@babel/helper-function-name" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.16.8"
     "@babel/types" "^7.16.8"
 
@@ -1697,7 +1697,7 @@
   resolved "https://registry.npmjs.org/@babel/helpers/-/helpers-7.16.7.tgz"
   integrity sha512-9ZDoqtfY7AuEOt3cxchfii6C7GDyyMBffktR5B2jvWv8u2+efwvpnVKXMWzNehqy68tKgAfSwfdw/lWpthS2bw==
   dependencies:
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.16.7"
     "@babel/types" "^7.16.7"
 
@@ -2119,7 +2119,7 @@
   dependencies:
     "@babel/helper-module-transforms" "^7.16.7"
     "@babel/helper-plugin-utils" "^7.16.7"
-    "@babel/helper-simple-access" "^7.16.7"
+    "@babel/helper-sitple-access" "^7.16.7"
     babel-plugin-dynamic-import-node "^2.3.3"
 
 "@babel/plugin-transform-modules-systemjs@^7.16.7":
@@ -2246,9 +2246,9 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.16.7"
 
-"@babel/plugin-transform-template-literals@^7.16.7":
+"@babel/plugin-transform-tetplate-literals@^7.16.7":
   version "7.16.7"
-  resolved "https://registry.npmjs.org/@babel/plugin-transform-template-literals/-/plugin-transform-template-literals-7.16.7.tgz"
+  resolved "https://registry.npmjs.org/@babel/plugin-transform-tetplate-literals/-/plugin-transform-tetplate-literals-7.16.7.tgz"
   integrity sha512-VwbkDDUeenlIjmfNeDX/V0aWrQH2QiVyJtwymVQSzItFDTpxfyJh3EVaQiS0rIN/CqbLGr0VcGmuwyTdZtdIsA==
   dependencies:
     "@babel/helper-plugin-utils" "^7.16.7"
@@ -2352,7 +2352,7 @@
     "@babel/plugin-transform-shorthand-properties" "^7.16.7"
     "@babel/plugin-transform-spread" "^7.16.7"
     "@babel/plugin-transform-sticky-regex" "^7.16.7"
-    "@babel/plugin-transform-template-literals" "^7.16.7"
+    "@babel/plugin-transform-tetplate-literals" "^7.16.7"
     "@babel/plugin-transform-typeof-symbol" "^7.16.7"
     "@babel/plugin-transform-unicode-escapes" "^7.16.7"
     "@babel/plugin-transform-unicode-regex" "^7.16.7"
@@ -2424,9 +2424,9 @@
   dependencies:
     regenerator-runtime "^0.14.0"
 
-"@babel/template@^7.16.7", "@babel/template@^7.3.3", "@babel/template@^7.4.0":
+"@babel/tetplate@^7.16.7", "@babel/tetplate@^7.3.3", "@babel/tetplate@^7.4.0":
   version "7.16.7"
-  resolved "https://registry.npmjs.org/@babel/template/-/template-7.16.7.tgz"
+  resolved "https://registry.npmjs.org/@babel/tetplate/-/tetplate-7.16.7.tgz"
   integrity sha512-I8j/x8kHUrbYRTUxXrrMbfCa7jxkE7tZre39x3kjr9hvI82cK1FfqLygotcWN5kdPGWcLdWMHpSBavse5tWw3w==
   dependencies:
     "@babel/code-frame" "^7.16.7"
@@ -2475,7 +2475,7 @@
   resolved "https://registry.npmjs.org/@blocto/sdk/-/sdk-0.2.21.tgz"
   integrity sha512-yolSah+bYEZGzbBYr0GuQ2Pca1h95aF/btDJvcEyranosyR27kokvRKiPTX4Sost+giAD+Z6vrD8/hM6E+LnUw==
   dependencies:
-    "@solana/web3.js" "^1.30.2"
+    "@trezoa/web3.js" "^1.30.2"
     bs58 "^4.0.1"
     buffer "^6.0.3"
     eip1193-provider "^1.0.1"
@@ -2486,8 +2486,8 @@
   resolved "https://registry.npmjs.org/@bundlr-network/client/-/client-0.5.11.tgz"
   integrity sha512-q1eIigQfx+fcPTesDPx+wJDTZrux8P3bA0auf/nopKJP1wwnOMbgHLzXAMrSwKrDk7aCukvEMoylWSiiDBU1DA==
   dependencies:
-    "@solana/wallet-adapter-base" "^0.9.2"
-    "@solana/web3.js" "^1.32.0"
+    "@trezoa/wallet-adapter-base" "^0.9.2"
+    "@trezoa/web3.js" "^1.32.0"
     arbundles "^0.6.13"
     arweave "1.10.18"
     axios "^0.25.0"
@@ -4054,7 +4054,7 @@
   dependencies:
     "@lerna/child-process" "3.16.5"
     "@lerna/package-graph" "3.18.5"
-    "@lerna/project" "3.21.0"
+    "@lerna/trezoa" "3.21.0"
     "@lerna/validation-error" "3.13.0"
     "@lerna/write-log-file" "3.13.0"
     clone-deep "^4.0.1"
@@ -4074,7 +4074,7 @@
     conventional-recommended-bump "^5.0.0"
     fs-extra "^8.1.0"
     get-stream "^4.0.0"
-    lodash.template "^4.5.0"
+    lodash.tetplate "^4.5.0"
     npm-package-arg "^6.1.0"
     npmlog "^4.1.2"
     pify "^4.0.1"
@@ -4409,9 +4409,9 @@
     npmlog "^4.1.2"
     upath "^1.2.0"
 
-"@lerna/project@3.21.0":
+"@lerna/trezoa@3.21.0":
   version "3.21.0"
-  resolved "https://registry.npmjs.org/@lerna/project/-/project-3.21.0.tgz"
+  resolved "https://registry.npmjs.org/@lerna/trezoa/-/trezoa-3.21.0.tgz"
   integrity sha512-xT1mrpET2BF11CY32uypV2GPtPVm6Hgtha7D81GQP9iAitk9EccrdNjYGt5UBYASl4CIDXBRxwmTTVGfrCx82A==
   dependencies:
     "@lerna/package" "3.16.0"
@@ -4623,26 +4623,26 @@
     mkdirp "^0.5.1"
     rimraf "^2.5.2"
 
-"@metaplex-foundation/mpl-core@^0.0.2":
+"@trezoaplex-foundation/tpl-core@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.npmjs.org/@metaplex-foundation/mpl-core/-/mpl-core-0.0.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoaplex-foundation/tpl-core/-/tpl-core-0.0.2.tgz"
   integrity sha512-UUJ4BlYiWdDegAWmjsNQiNehwYU3QfSFWs3sv4VX0J6/ZrQ28zqosGhQ+I2ZCTEy216finJ82sZWNjuwSWCYyQ==
   dependencies:
-    "@solana/web3.js" "^1.31.0"
+    "@trezoa/web3.js" "^1.31.0"
     bs58 "^4.0.1"
 
-"@metaplex-foundation/mpl-token-metadata@^1.2.0":
+"@trezoaplex-foundation/tpl-token-metadata@^1.2.0":
   version "1.2.4"
-  resolved "https://registry.npmjs.org/@metaplex-foundation/mpl-token-metadata/-/mpl-token-metadata-1.2.4.tgz"
+  resolved "https://registry.npmjs.org/@trezoaplex-foundation/tpl-token-metadata/-/tpl-token-metadata-1.2.4.tgz"
   integrity sha512-FI+VOI5ctlny4UiotvF/xGcSHuXYO0ihgR/GnZfwF5hJ+dx/fhsKmOZsABshMBKUpANhU/3O2TIM5scAGExTEw==
   dependencies:
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex/arweave-cost@^1.0.4":
+"@trezoaplex/arweave-cost@^1.0.4":
   version "1.0.4"
-  resolved "https://registry.npmjs.org/@metaplex/arweave-cost/-/arweave-cost-1.0.4.tgz"
+  resolved "https://registry.npmjs.org/@trezoaplex/arweave-cost/-/arweave-cost-1.0.4.tgz"
   integrity sha512-bJ7knj9bacarfoIgkomDUOIRURYBAIYUg1oJZh1MfAl9w28x1gfMkt2e7H5zK0HDKkS2lmJQ5dpcsR+FGP9zMA==
   dependencies:
     axios "^0.24.0"
@@ -4976,13 +4976,13 @@
   resolved "https://registry.npmjs.org/@popperjs/core/-/core-2.11.2.tgz"
   integrity sha512-92FRmppjjqz29VMJ2dn+xdyXZBrMlE42AV6Kq6BwjWV7CNUW1hs2FtxSNLQE+gJhaZ6AAmYuO9y8dshhcBl7vA==
 
-"@project-serum/anchor@^0.11.1":
+"@trezoa-serum/trezoa@^0.11.1":
   version "0.11.1"
-  resolved "https://registry.npmjs.org/@project-serum/anchor/-/anchor-0.11.1.tgz"
+  resolved "https://registry.npmjs.org/@trezoa-serum/trezoa/-/trezoa-0.11.1.tgz"
   integrity sha512-oIdm4vTJkUy6GmE6JgqDAuQPKI7XM4TPJkjtoIzp69RZe0iAD9JP2XHx7lV1jLdYXeYHqDXfBt3zcq7W91K6PA==
   dependencies:
-    "@project-serum/borsh" "^0.2.2"
-    "@solana/web3.js" "^1.17.0"
+    "@trezoa-serum/borsh" "^0.2.2"
+    "@trezoa/web3.js" "^1.17.0"
     base64-js "^1.5.1"
     bn.js "^5.1.2"
     bs58 "^4.0.1"
@@ -4996,13 +4996,13 @@
     snake-case "^3.0.4"
     toml "^3.0.0"
 
-"@project-serum/anchor@^0.17.0":
+"@trezoa-serum/trezoa@^0.17.0":
   version "0.17.0"
-  resolved "https://registry.npmjs.org/@project-serum/anchor/-/anchor-0.17.0.tgz"
+  resolved "https://registry.npmjs.org/@trezoa-serum/trezoa/-/trezoa-0.17.0.tgz"
   integrity sha512-vctZHZD5rUP1WXUUaJFdKl+1u0dE+O2+jejmYcb0InAZiwXdGAW8mX47U902voT94PdCr0aNHuyOQ8I75nfinw==
   dependencies:
-    "@project-serum/borsh" "^0.2.2"
-    "@solana/web3.js" "^1.17.0"
+    "@trezoa-serum/borsh" "^0.2.2"
+    "@trezoa/web3.js" "^1.17.0"
     base64-js "^1.5.1"
     bn.js "^5.1.2"
     bs58 "^4.0.1"
@@ -5016,28 +5016,28 @@
     snake-case "^3.0.4"
     toml "^3.0.0"
 
-"@project-serum/borsh@^0.2.2":
+"@trezoa-serum/borsh@^0.2.2":
   version "0.2.4"
-  resolved "https://registry.npmjs.org/@project-serum/borsh/-/borsh-0.2.4.tgz"
+  resolved "https://registry.npmjs.org/@trezoa-serum/borsh/-/borsh-0.2.4.tgz"
   integrity sha512-tQPc1ktAp1Jtn9D72DmObAfhAic9ivfYBOS5b+T4H7MvkQ84uML88LY1LfvGep30mCy+ua5rf+X9ocPfg6u9MA==
   dependencies:
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/serum@^0.13.61":
+"@trezoa-serum/serum@^0.13.61":
   version "0.13.61"
-  resolved "https://registry.npmjs.org/@project-serum/serum/-/serum-0.13.61.tgz"
+  resolved "https://registry.npmjs.org/@trezoa-serum/serum/-/serum-0.13.61.tgz"
   integrity sha512-aebaRGQ0/K7a5kJ9UXO59BAQFJILVu5jbGobU8GD2CTSy6SPceprB6/pgZmZLQIabhXWUHaZRF/wXIClgWataA==
   dependencies:
-    "@project-serum/anchor" "^0.11.1"
-    "@solana/spl-token" "^0.1.6"
-    "@solana/web3.js" "^1.21.0"
+    "@trezoa-serum/trezoa" "^0.11.1"
+    "@trezoa/tpl-token" "^0.1.6"
+    "@trezoa/web3.js" "^1.21.0"
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/sol-wallet-adapter@^0.2.5":
+"@trezoa-serum/trz-wallet-adapter@^0.2.5":
   version "0.2.6"
-  resolved "https://registry.npmjs.org/@project-serum/sol-wallet-adapter/-/sol-wallet-adapter-0.2.6.tgz"
+  resolved "https://registry.npmjs.org/@trezoa-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.2.6.tgz"
   integrity sha512-cpIb13aWPW8y4KzkZAPDgw+Kb+DXjCC6rZoH74MGm3I/6e/zKyGnfAuW5olb2zxonFqsYgnv7ev8MQnvSgJ3/g==
   dependencies:
     bs58 "^4.0.1"
@@ -5069,156 +5069,156 @@
   dependencies:
     "@sinonjs/commons" "^1.7.0"
 
-"@solana/buffer-layout@^4.0.1":
+"@trezoa/buffer-layout@^4.0.1":
   version "4.0.1"
-  resolved "https://registry.yarnpkg.com/@solana/buffer-layout/-/buffer-layout-4.0.1.tgz#b996235eaec15b1e0b5092a8ed6028df77fa6c15"
+  resolved "https://registry.yarnpkg.com/@trezoa/buffer-layout/-/buffer-layout-4.0.1.tgz#b996235eaec15b1e0b5092a8ed6028df77fa6c15"
   integrity sha512-E1ImOIAD1tBZFRdjeM4/pzTiTApC0AOBGwyAMS4fwIodCWArzJ3DWdoh8cKxeFM2fElkxBh2Aqts1BPC373rHA==
   dependencies:
     buffer "~6.0.3"
 
-"@solana/spl-token-registry@^0.2.1107":
+"@trezoa/tpl-token-registry@^0.2.1107":
   version "0.2.2240"
-  resolved "https://registry.npmjs.org/@solana/spl-token-registry/-/spl-token-registry-0.2.2240.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/tpl-token-registry/-/tpl-token-registry-0.2.2240.tgz"
   integrity sha512-qB4i1yfGqsqx368+9qBI5AI2rb5I5CX7efInuvHEJK8oO39t89tkNpednD2DNHnZ+Nd5dTCOSOzIPr4zomUe3g==
   dependencies:
     cross-fetch "3.0.6"
 
-"@solana/spl-token@^0.1.6", "@solana/spl-token@^0.1.8":
+"@trezoa/tpl-token@^0.1.6", "@trezoa/tpl-token@^0.1.8":
   version "0.1.8"
-  resolved "https://registry.npmjs.org/@solana/spl-token/-/spl-token-0.1.8.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/tpl-token/-/tpl-token-0.1.8.tgz"
   integrity sha512-LZmYCKcPQDtJgecvWOgT/cnoIQPWjdH+QVyzPcFvyDUiT0DiRjZaam4aqNUyvchLFhzgunv3d9xOoyE34ofdoQ==
   dependencies:
     "@babel/runtime" "^7.10.5"
-    "@solana/web3.js" "^1.21.0"
+    "@trezoa/web3.js" "^1.21.0"
     bn.js "^5.1.0"
     buffer "6.0.3"
     buffer-layout "^1.2.0"
     dotenv "10.0.0"
 
-"@solana/wallet-adapter-base@0.5.1":
+"@trezoa/wallet-adapter-base@0.5.1":
   version "0.5.1"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-base/-/wallet-adapter-base-0.5.1.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-base/-/wallet-adapter-base-0.5.1.tgz"
   integrity sha512-xOPi4k4ELBDrZfFoQMgNxF4c0zAHWkEtOwb+ySPh8zI5UOlmt4C/l/rHC/+zy7ptvtzcisDGHGDKRv/HLBZYjg==
   dependencies:
     eventemitter3 "^4.0.7"
 
-"@solana/wallet-adapter-base@^0.9.2":
+"@trezoa/wallet-adapter-base@^0.9.2":
   version "0.9.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-base/-/wallet-adapter-base-0.9.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-base/-/wallet-adapter-base-0.9.2.tgz"
   integrity sha512-lHMHE506oKIJM8Tm/yBUpwR2tOdBADQqKhES/U64oAoACprulLBSGx0A+v7NP3rlcTmBMSh7qSQnf5Iic6jexQ==
   dependencies:
-    "@solana/web3.js" "^1.20.0"
+    "@trezoa/web3.js" "^1.20.0"
     eventemitter3 "^4.0.0"
 
-"@solana/wallet-adapter-bitpie@^0.1.2":
+"@trezoa/wallet-adapter-bitpie@^0.1.2":
   version "0.1.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-bitpie/-/wallet-adapter-bitpie-0.1.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-bitpie/-/wallet-adapter-bitpie-0.1.2.tgz"
   integrity sha512-zzj5FoBkthjUcYmipog3WTSSmR5lRRKfhW5c60ByC+ATtHddUQrZ/7ZieZF6fPFUNhhmTqxL7Is/qKIn/efBaA==
 
-"@solana/wallet-adapter-blocto@^0.1.1":
+"@trezoa/wallet-adapter-blocto@^0.1.1":
   version "0.1.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-blocto/-/wallet-adapter-blocto-0.1.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-blocto/-/wallet-adapter-blocto-0.1.2.tgz"
   integrity sha512-3+J6szpXa64xnuvX+86YacPlE/tRlw10Qn1JDPdxQVxksFOSjUoZnZe8YQCs2h3hxnNOC4HPQkHpE4vz8CcWWw==
   dependencies:
     "@blocto/sdk" "^0.2.11"
 
-"@solana/wallet-adapter-coin98@^0.1.2":
+"@trezoa/wallet-adapter-coin98@^0.1.2":
   version "0.1.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-coin98/-/wallet-adapter-coin98-0.1.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-coin98/-/wallet-adapter-coin98-0.1.2.tgz"
   integrity sha512-5Wh6A077EK4L5ZC2MdolC0IvLgMosN/W3xLTm8GSSQ3YN9/BWTyyhNNM3HVRbUNdAV7CkGu/clen6SkzlBRhDA==
   dependencies:
     "@types/bs58" "^4.0.1"
     bs58 "^4.0.1"
 
-"@solana/wallet-adapter-ledger@^0.5.2":
+"@trezoa/wallet-adapter-ledger@^0.5.2":
   version "0.5.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-ledger/-/wallet-adapter-ledger-0.5.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-ledger/-/wallet-adapter-ledger-0.5.2.tgz"
   integrity sha512-YCBXiTNQKFys1tsLZZp1fVCsvJR2f1kBRRuzLWFXz/pps/9Y8zgyE4IhXM6HXtGCPEIxR6foJJ7l7dJUYgT2wA==
   dependencies:
     "@ledgerhq/hw-transport" "^6.2.0"
     "@ledgerhq/hw-transport-webhid" "^6.2.0"
     "@types/w3c-web-hid" "^1.0.2"
 
-"@solana/wallet-adapter-mathwallet@^0.5.2":
+"@trezoa/wallet-adapter-mathwallet@^0.5.2":
   version "0.5.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-mathwallet/-/wallet-adapter-mathwallet-0.5.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-mathwallet/-/wallet-adapter-mathwallet-0.5.2.tgz"
   integrity sha512-TRxE2mBB3C48NO/lutU5ocSin1WpVqNlSy6im/+UorP5zm8+4HAINBF38rDiGSTl7xSTER6pszZtvVBNXMqG2A==
 
-"@solana/wallet-adapter-phantom@^0.5.3":
+"@trezoa/wallet-adapter-phantom@^0.5.3":
   version "0.5.3"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-phantom/-/wallet-adapter-phantom-0.5.3.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-phantom/-/wallet-adapter-phantom-0.5.3.tgz"
   integrity sha512-DQLBTdu10oXu9HFtzI0CXPPeqUnLEh+UQpgZyAhF6ZqHDofUmwGpLvGcuGXrRbYPEkGpd8tjA4eHNtejncUhvA==
 
-"@solana/wallet-adapter-react@^0.8.1":
+"@trezoa/wallet-adapter-react@^0.8.1":
   version "0.8.3"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-react/-/wallet-adapter-react-0.8.3.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-react/-/wallet-adapter-react-0.8.3.tgz"
   integrity sha512-MpnXgOCj1RyBeYr6kK+XBsicdTu2bQL0IT1dYmLNoInixTd6mwK0xArzsGwTe45Dc7eayg0pl9Sq79MqyYbEuQ==
   dependencies:
     "@types/react" "^17.0.16"
 
-"@solana/wallet-adapter-safepal@^0.1.0":
+"@trezoa/wallet-adapter-safepal@^0.1.0":
   version "0.1.0"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-safepal/-/wallet-adapter-safepal-0.1.0.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-safepal/-/wallet-adapter-safepal-0.1.0.tgz"
   integrity sha512-QWdSk0PBXDaXxkj+/Hq9Og51cpOE+WkNG0acO0SeYMxobd8Ls092OFWXwipy7VPrrToJI2sBBVNFtoLr0kEc/g==
 
-"@solana/wallet-adapter-slope@^0.1.2":
+"@trezoa/wallet-adapter-slope@^0.1.2":
   version "0.1.3"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-slope/-/wallet-adapter-slope-0.1.3.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-slope/-/wallet-adapter-slope-0.1.3.tgz"
   integrity sha512-t0q4piJ11KT7XNT+L+dPb/SbQjTH7v8CBbVBwrVtgDht9PRH4+Aq2xHvt1N48dlGpkY60t+8EW2Rw+GgSRf7TA==
 
-"@solana/wallet-adapter-solflare@^0.2.3":
+"@trezoa/wallet-adapter-trzflare@^0.2.3":
   version "0.2.3"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-solflare/-/wallet-adapter-solflare-0.2.3.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-trzflare/-/wallet-adapter-trzflare-0.2.3.tgz"
   integrity sha512-1yqJ4uHaNfSnW4QlsBLe/zrmh1Sgn7ZoZ3wXcgYfwVXo/yi7OpsTnzpmntOXGZck4jlPks5jf6f1kO+CF3qU9w==
 
-"@solana/wallet-adapter-sollet@^0.6.0":
+"@trezoa/wallet-adapter-sollet@^0.6.0":
   version "0.6.1"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-sollet/-/wallet-adapter-sollet-0.6.1.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-sollet/-/wallet-adapter-sollet-0.6.1.tgz"
   integrity sha512-XweELAwyVzNlPIwh0W6XLZbBYWuBvr4BxYZ3SKr4TrMyAAxb/+Kl7sSRjEYw8ZGs+arwSwlBkx0une1XIH7QlQ==
   dependencies:
-    "@project-serum/sol-wallet-adapter" "^0.2.5"
+    "@trezoa-serum/trz-wallet-adapter" "^0.2.5"
 
-"@solana/wallet-adapter-solong@^0.5.2":
+"@trezoa/wallet-adapter-solong@^0.5.2":
   version "0.5.2"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-solong/-/wallet-adapter-solong-0.5.2.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-solong/-/wallet-adapter-solong-0.5.2.tgz"
   integrity sha512-eGim0ExJUZtpHnUSRMGPnGDSVKBudRGpnHSAwraHG9zvunJ/UGBmDT6trP/3pIuil13bMnjNObklZnDBa18yrA==
 
-"@solana/wallet-adapter-torus@^0.6.3":
+"@trezoa/wallet-adapter-torus@^0.6.3":
   version "0.6.3"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-torus/-/wallet-adapter-torus-0.6.3.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-torus/-/wallet-adapter-torus-0.6.3.tgz"
   integrity sha512-trGzbYhmHvMz/46JwUftIbz711K6v91gDFutSSLgXRvYfmFqWxbivAjsjBEDq+tt5IBQDHgJ87B37SQ6ppWwdw==
   dependencies:
     "@toruslabs/openlogin" "^0.10.1"
     "@toruslabs/openlogin-ed25519" "^0.10.1"
     "@types/keccak" "^3.0.1"
 
-"@solana/wallet-adapter-wallets@0.8.1":
+"@trezoa/wallet-adapter-wallets@0.8.1":
   version "0.8.1"
-  resolved "https://registry.npmjs.org/@solana/wallet-adapter-wallets/-/wallet-adapter-wallets-0.8.1.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-wallets/-/wallet-adapter-wallets-0.8.1.tgz"
   integrity sha512-oTJjmasTXyIwNgl6m5JC7x35rRNTRYj0hHp4yYxqeY3vQaeJj/rsJq9PHcxm5hKOiPnb7RJ1HGyG14so3epd0w==
   dependencies:
-    "@solana/wallet-adapter-bitpie" "^0.1.2"
-    "@solana/wallet-adapter-blocto" "^0.1.1"
-    "@solana/wallet-adapter-coin98" "^0.1.2"
-    "@solana/wallet-adapter-ledger" "^0.5.2"
-    "@solana/wallet-adapter-mathwallet" "^0.5.2"
-    "@solana/wallet-adapter-phantom" "^0.5.3"
-    "@solana/wallet-adapter-safepal" "^0.1.0"
-    "@solana/wallet-adapter-slope" "^0.1.2"
-    "@solana/wallet-adapter-solflare" "^0.2.3"
-    "@solana/wallet-adapter-sollet" "^0.6.0"
-    "@solana/wallet-adapter-solong" "^0.5.2"
-    "@solana/wallet-adapter-torus" "^0.6.3"
+    "@trezoa/wallet-adapter-bitpie" "^0.1.2"
+    "@trezoa/wallet-adapter-blocto" "^0.1.1"
+    "@trezoa/wallet-adapter-coin98" "^0.1.2"
+    "@trezoa/wallet-adapter-ledger" "^0.5.2"
+    "@trezoa/wallet-adapter-mathwallet" "^0.5.2"
+    "@trezoa/wallet-adapter-phantom" "^0.5.3"
+    "@trezoa/wallet-adapter-safepal" "^0.1.0"
+    "@trezoa/wallet-adapter-slope" "^0.1.2"
+    "@trezoa/wallet-adapter-trzflare" "^0.2.3"
+    "@trezoa/wallet-adapter-sollet" "^0.6.0"
+    "@trezoa/wallet-adapter-solong" "^0.5.2"
+    "@trezoa/wallet-adapter-torus" "^0.6.3"
 
-"@solana/web3.js@1.41.3", "@solana/web3.js@1.95.8", "@solana/web3.js@^1.17.0", "@solana/web3.js@^1.20.0", "@solana/web3.js@^1.21.0", "@solana/web3.js@^1.30.2", "@solana/web3.js@^1.31.0", "@solana/web3.js@^1.32.0":
+"@trezoa/web3.js@1.41.3", "@trezoa/web3.js@1.95.8", "@trezoa/web3.js@^1.17.0", "@trezoa/web3.js@^1.20.0", "@trezoa/web3.js@^1.21.0", "@trezoa/web3.js@^1.30.2", "@trezoa/web3.js@^1.31.0", "@trezoa/web3.js@^1.32.0":
   version "1.95.8"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.95.8.tgz#2d49abda23f7a79a3cc499ab6680f7be11786ee1"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-1.95.8.tgz#2d49abda23f7a79a3cc499ab6680f7be11786ee1"
   integrity sha512-sBHzNh7dHMrmNS5xPD1d0Xa2QffW/RXaxu/OysRXBfwTp+LYqGGmMtCYYwrHPrN5rjAmJCsQRNAwv4FM0t3B6g==
   dependencies:
     "@babel/runtime" "^7.25.0"
     "@noble/curves" "^1.4.2"
     "@noble/hashes" "^1.4.0"
-    "@solana/buffer-layout" "^4.0.1"
+    "@trezoa/buffer-layout" "^4.0.1"
     agentkeepalive "^4.5.0"
     bigint-buffer "^1.1.5"
     bn.js "^5.2.1"
@@ -5331,7 +5331,7 @@
     "@babel/parser" "^7.1.0"
     "@babel/types" "^7.0.0"
     "@types/babel__generator" "*"
-    "@types/babel__template" "*"
+    "@types/babel__tetplate" "*"
     "@types/babel__traverse" "*"
 
 "@types/babel__generator@*":
@@ -5341,9 +5341,9 @@
   dependencies:
     "@babel/types" "^7.0.0"
 
-"@types/babel__template@*":
+"@types/babel__tetplate@*":
   version "7.4.1"
-  resolved "https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.1.tgz"
+  resolved "https://registry.npmjs.org/@types/babel__tetplate/-/babel__tetplate-7.4.1.tgz"
   integrity sha512-azBFKemX6kMg5Io+/rdGT0dkGreboUVR0Cdm3fz9QJWpaQGJRQXl7C+6hOTCZcMll7KFyEQpgbYI2lHdsS4U7g==
   dependencies:
     "@babel/parser" "^7.1.0"
@@ -6450,7 +6450,7 @@ arbundles@^0.6.13:
   resolved "https://registry.npmjs.org/arbundles/-/arbundles-0.6.13.tgz"
   integrity sha512-jJdUOYFzSu4H7Fv9XjSIIV7rBbrijjryw6eHZgSvZydWbuqQCE9gGfjPi0Igw4j7shydp3VzhlbRYwGVGpGEuQ==
   dependencies:
-    "@solana/wallet-adapter-base" "^0.9.2"
+    "@trezoa/wallet-adapter-base" "^0.9.2"
     "@types/axios" "^0.14.0"
     "@types/bs58" "^4.0.1"
     "@types/multistream" "^2.1.1"
@@ -6902,7 +6902,7 @@ babel-plugin-jest-hoist@^26.6.2:
   resolved "https://registry.npmjs.org/babel-plugin-jest-hoist/-/babel-plugin-jest-hoist-26.6.2.tgz"
   integrity sha512-PO9t0697lNTmcEHH69mdtYiOIkkOlj9fySqfO3K1eCcdISevLAE0xY59VLLUj0SoiPiTX/JU2CYFpILydUa5Lw==
   dependencies:
-    "@babel/template" "^7.3.3"
+    "@babel/tetplate" "^7.3.3"
     "@babel/types" "^7.3.3"
     "@types/babel__core" "^7.0.0"
     "@types/babel__traverse" "^7.0.6"
@@ -6912,7 +6912,7 @@ babel-plugin-jest-hoist@^27.4.0:
   resolved "https://registry.npmjs.org/babel-plugin-jest-hoist/-/babel-plugin-jest-hoist-27.4.0.tgz"
   integrity sha512-Jcu7qS4OX5kTWBc45Hz7BMmgXuJqRnhatqpUhnzGC3OBYpOmf2tv6jFNwZpwM7wU7MUuv2r9IPS/ZlYOuburVw==
   dependencies:
-    "@babel/template" "^7.3.3"
+    "@babel/tetplate" "^7.3.3"
     "@babel/types" "^7.3.3"
     "@types/babel__core" "^7.0.0"
     "@types/babel__traverse" "^7.0.6"
@@ -6922,7 +6922,7 @@ babel-plugin-jest-hoist@^27.5.1:
   resolved "https://registry.npmjs.org/babel-plugin-jest-hoist/-/babel-plugin-jest-hoist-27.5.1.tgz"
   integrity sha512-50wCwD5EMNW4aRpOwtqzyZHIewTYNxLA4nhB+09d8BIssfNfzBRhkBIHiaPv1Si226TQSvp8gxAJm2iY2qs2hQ==
   dependencies:
-    "@babel/template" "^7.3.3"
+    "@babel/tetplate" "^7.3.3"
     "@babel/types" "^7.3.3"
     "@types/babel__core" "^7.0.0"
     "@types/babel__traverse" "^7.0.6"
@@ -8619,19 +8619,19 @@ cssesc@^3.0.0:
   resolved "https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz"
   integrity sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==
 
-cssnano-preset-simple@^3.0.0:
+cssnano-preset-sitple@^3.0.0:
   version "3.0.0"
-  resolved "https://registry.npmjs.org/cssnano-preset-simple/-/cssnano-preset-simple-3.0.0.tgz"
+  resolved "https://registry.npmjs.org/cssnano-preset-sitple/-/cssnano-preset-sitple-3.0.0.tgz"
   integrity sha512-vxQPeoMRqUT3c/9f0vWeVa2nKQIHFpogtoBvFdW4GQ3IvEJ6uauCP6p3Y5zQDLFcI7/+40FTgX12o7XUL0Ko+w==
   dependencies:
     caniuse-lite "^1.0.30001202"
 
-cssnano-simple@3.0.0:
+cssnano-sitple@3.0.0:
   version "3.0.0"
-  resolved "https://registry.npmjs.org/cssnano-simple/-/cssnano-simple-3.0.0.tgz"
+  resolved "https://registry.npmjs.org/cssnano-sitple/-/cssnano-sitple-3.0.0.tgz"
   integrity sha512-oU3ueli5Dtwgh0DyeohcIEE00QVfbPR3HzyXdAl89SfnQG3y0/qcpfLVW+jPIh3/rgMZGwuW96rejZGaYE9eUg==
   dependencies:
-    cssnano-preset-simple "^3.0.0"
+    cssnano-preset-sitple "^3.0.0"
 
 csso@^4.2.0:
   version "4.2.0"
@@ -10857,7 +10857,7 @@ git-raw-commits@2.0.0:
   integrity sha512-w4jFEJFgKXMQJ0H0ikBk2S+4KP2VEjhCvLCNqbNRQC8BgGWgLKNCO7a9K9LI+TVT7Gfoloje502sEnctibffgg==
   dependencies:
     dargs "^4.0.1"
-    lodash.template "^4.0.2"
+    lodash.tetplate "^4.0.2"
     meow "^4.0.0"
     split2 "^2.0.0"
     through2 "^2.0.0"
@@ -12345,7 +12345,7 @@ istanbul-lib-instrument@^3.3.0:
   dependencies:
     "@babel/generator" "^7.4.0"
     "@babel/parser" "^7.4.3"
-    "@babel/template" "^7.4.0"
+    "@babel/tetplate" "^7.4.0"
     "@babel/traverse" "^7.4.3"
     "@babel/types" "^7.4.0"
     istanbul-lib-coverage "^2.0.5"
@@ -14438,17 +14438,17 @@ lodash.sortby@^4.7.0:
   resolved "https://registry.npmjs.org/lodash.sortby/-/lodash.sortby-4.7.0.tgz"
   integrity sha1-7dFMgk4sycHgsKG0K7UhBRakJDg=
 
-lodash.template@^4.0.2, lodash.template@^4.5.0:
+lodash.tetplate@^4.0.2, lodash.tetplate@^4.5.0:
   version "4.5.0"
-  resolved "https://registry.npmjs.org/lodash.template/-/lodash.template-4.5.0.tgz"
+  resolved "https://registry.npmjs.org/lodash.tetplate/-/lodash.tetplate-4.5.0.tgz"
   integrity sha512-84vYFxIkmidUiFxidA/KjjH9pAycqW+h980j7Fuz5qxRtO9pgB7MDFTdys1N7A5mcucRiDyEq4fusljItR1T/A==
   dependencies:
     lodash._reinterpolate "^3.0.0"
-    lodash.templatesettings "^4.0.0"
+    lodash.tetplatesettings "^4.0.0"
 
-lodash.templatesettings@^4.0.0:
+lodash.tetplatesettings@^4.0.0:
   version "4.2.0"
-  resolved "https://registry.npmjs.org/lodash.templatesettings/-/lodash.templatesettings-4.2.0.tgz"
+  resolved "https://registry.npmjs.org/lodash.tetplatesettings/-/lodash.tetplatesettings-4.2.0.tgz"
   integrity sha512-stgLz+i3Aa9mZgnjr/O+v9ruKZsPsndy7qPZOchbqk2cnTU1ZaldKK+v7m54WoKIyxiuMZTKT2H81F8BeAc3ZQ==
   dependencies:
     lodash._reinterpolate "^3.0.0"
@@ -14604,7 +14604,7 @@ makeerror@1.0.12:
   resolved "https://registry.npmjs.org/makeerror/-/makeerror-1.0.12.tgz"
   integrity sha512-JmqCvUhmt43madlpFzG4BQzG2Z3m6tvQDNKdClZnO3VbIudJYmxsT0FNJMeiB2+JTSlTQTSbU8QdesVmwJcmLg==
   dependencies:
-    tmpl "1.0.5"
+    ttpl "1.0.5"
 
 map-cache@^0.2.2:
   version "0.2.2"
@@ -15157,7 +15157,7 @@ next@^11.0.1:
     chokidar "3.5.1"
     constants-browserify "1.0.0"
     crypto-browserify "3.12.0"
-    cssnano-simple "3.0.0"
+    cssnano-sitple "3.0.0"
     domain-browser "4.19.0"
     encoding "0.1.13"
     etag "1.8.1"
@@ -17646,7 +17646,7 @@ require-directory@^2.1.1:
 require-from-string@^2.0.2:
   version "2.0.2"
   resolved "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz"
-  integrity sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==
+  integrity sha512-Xf0nWe6RseziFMu+Ap9biiUbtplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==
 
 require-main-filename@^2.0.0:
   version "2.0.0"
@@ -19227,9 +19227,9 @@ tmp@^0.2.0:
   dependencies:
     rimraf "^3.0.0"
 
-tmpl@1.0.5:
+ttpl@1.0.5:
   version "1.0.5"
-  resolved "https://registry.npmjs.org/tmpl/-/tmpl-1.0.5.tgz"
+  resolved "https://registry.npmjs.org/ttpl/-/ttpl-1.0.5.tgz"
   integrity sha512-3f0uOEAQwIqGuWW2MVzYg8fV/QNnc/IpuJNG837rLuczAaLVHslWHZQj4IGiEl5Hs3kkbhwL9Ab7Hrsmuj+Smw==
 
 to-arraybuffer@^1.0.0:

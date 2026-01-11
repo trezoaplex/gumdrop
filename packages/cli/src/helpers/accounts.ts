@@ -1,18 +1,18 @@
-import { Keypair, PublicKey } from '@solana/web3.js';
+import { Keypair, PublicKey } from '@trezoa/web3.js';
 import {
   SPL_ASSOCIATED_TOKEN_ACCOUNT_PROGRAM_ID,
   TOKEN_METADATA_PROGRAM_ID,
   TOKEN_PROGRAM_ID,
   GUMDROP_DISTRIBUTOR_ID,
 } from './constants';
-import * as anchor from '@project-serum/anchor';
+import * as trezoa from '@trezoa-serum/trezoa';
 import log from 'loglevel';
 
 export const getMetadata = async (
-  mint: anchor.web3.PublicKey,
-): Promise<anchor.web3.PublicKey> => {
+  mint: trezoa.web3.PublicKey,
+): Promise<trezoa.web3.PublicKey> => {
   return (
-    await anchor.web3.PublicKey.findProgramAddress(
+    await trezoa.web3.PublicKey.findProgramAddress(
       [
         Buffer.from('metadata'),
         TOKEN_METADATA_PROGRAM_ID.toBuffer(),
@@ -24,10 +24,10 @@ export const getMetadata = async (
 };
 
 export const getMasterEdition = async (
-  mint: anchor.web3.PublicKey,
-): Promise<anchor.web3.PublicKey> => {
+  mint: trezoa.web3.PublicKey,
+): Promise<trezoa.web3.PublicKey> => {
   return (
-    await anchor.web3.PublicKey.findProgramAddress(
+    await trezoa.web3.PublicKey.findProgramAddress(
       [
         Buffer.from('metadata'),
         TOKEN_METADATA_PROGRAM_ID.toBuffer(),
@@ -40,12 +40,12 @@ export const getMasterEdition = async (
 };
 
 export const getEditionMarkPda = async (
-  mint: anchor.web3.PublicKey,
+  mint: trezoa.web3.PublicKey,
   edition: number,
-): Promise<anchor.web3.PublicKey> => {
+): Promise<trezoa.web3.PublicKey> => {
   const editionNumber = Math.floor(edition / 248);
   return (
-    await anchor.web3.PublicKey.findProgramAddress(
+    await trezoa.web3.PublicKey.findProgramAddress(
       [
         Buffer.from('metadata'),
         TOKEN_METADATA_PROGRAM_ID.toBuffer(),
@@ -78,28 +78,28 @@ export async function loadGumdropProgram(
   if (customRpcUrl) console.log('USING CUSTOM URL', customRpcUrl);
 
   // @ts-ignore
-  const solConnection = new anchor.web3.Connection(
+  const solConnection = new trezoa.web3.Connection(
     //@ts-ignore
     customRpcUrl || getCluster(env),
   );
 
-  const walletWrapper = new anchor.Wallet(walletKeyPair);
-  const provider = new anchor.Provider(solConnection, walletWrapper, {
+  const walletWrapper = new trezoa.Wallet(walletKeyPair);
+  const provider = new trezoa.Provider(solConnection, walletWrapper, {
     preflightCommitment: 'recent',
   });
-  const idl = await anchor.Program.fetchIdl(GUMDROP_DISTRIBUTOR_ID, provider);
-  const program = new anchor.Program(idl, GUMDROP_DISTRIBUTOR_ID, provider);
-  log.debug('program id from anchor', program.programId.toBase58());
+  const idl = await trezoa.Program.fetchIdl(GUMDROP_DISTRIBUTOR_ID, provider);
+  const program = new trezoa.Program(idl, GUMDROP_DISTRIBUTOR_ID, provider);
+  log.debug('program id from trezoa', program.programId.toBase58());
   return program;
 }
 
 export const getBalance = async (
-  account: anchor.web3.PublicKey,
+  account: trezoa.web3.PublicKey,
   env: string,
   customRpcUrl?: string,
 ): Promise<number> => {
   if (customRpcUrl) console.log('USING CUSTOM URL', customRpcUrl);
-  const connection = new anchor.web3.Connection(
+  const connection = new trezoa.web3.Connection(
     //@ts-ignore
     customRpcUrl || getCluster(env),
   );

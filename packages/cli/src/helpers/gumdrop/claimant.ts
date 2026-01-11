@@ -4,15 +4,15 @@ import {
   PublicKey,
   SystemProgram,
   TransactionInstruction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import {
   AccountLayout,
   MintInfo,
   MintLayout,
   Token,
   u64,
-} from '@solana/spl-token';
-import * as anchor from '@project-serum/anchor';
+} from '@trezoa/tpl-token';
+import * as trezoa from '@trezoa-serum/trezoa';
 import { sha256 } from 'js-sha256';
 import BN from 'bn.js';
 import * as bs58 from 'bs58';
@@ -121,10 +121,10 @@ export const getCandyMachine = async (
   connection: RPCConnection,
   candyMachineKey: PublicKey,
 ) => {
-  const candyMachineCoder = new anchor.Coder(
-    await anchor.Program.fetchIdl(CANDY_MACHINE_PROGRAM_V2_ID, {
+  const candyMachineCoder = new trezoa.Coder(
+    await trezoa.Program.fetchIdl(CANDY_MACHINE_PROGRAM_V2_ID, {
       connection: connection,
-    } as anchor.Provider),
+    } as trezoa.Provider),
   );
   if (candyMachineCoder === null) {
     throw new Error(`Could not fetch candy machine IDL`);
@@ -193,7 +193,7 @@ export const getCreatorTokenAccount = async (
 };
 
 const explorerUrlFor = (env: string, key: string) => {
-  return `https://explorer.solana.com/address/${key}?cluster=${env}`;
+  return `https://explorer.trezoa.com/address/${key}?cluster=${env}`;
 };
 
 export type ClaimInfo = { [key: string]: any };
@@ -799,7 +799,7 @@ export const closeGumdrop = async (
         Token.createCloseAccountInstruction(
           TOKEN_PROGRAM_ID,
           baseATAKey,
-          baseKey, // dest SOL
+          baseKey, // dest TRZ
           baseKey, // owner
           [],
         ),

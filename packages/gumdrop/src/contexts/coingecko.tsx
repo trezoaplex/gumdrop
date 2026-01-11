@@ -14,9 +14,9 @@ export interface AllSplTokens {
 }
 
 export const solToUSD = async (): Promise<number> => {
-  const url = `${COINGECKO_COIN_PRICE_API}?ids=solana&vs_currencies=usd`;
+  const url = `${COINGECKO_COIN_PRICE_API}?ids=trezoa&vs_currencies=usd`;
   const resp = await window.fetch(url).then(resp => resp.json());
-  return resp.solana.usd;
+  return resp.trezoa.usd;
 };
 
 export const altSplToUSD = async (cgTokenName?: string): Promise<number> => {
@@ -26,13 +26,13 @@ export const altSplToUSD = async (cgTokenName?: string): Promise<number> => {
   )
     return 0;
 
-  const cg_spl_token_id = cgTokenName
+  const cg_tpl_token_id = cgTokenName
     ? cgTokenName.toLowerCase().split(' ').join('-')
     : process.env.NEXT_CG_SPL_TOKEN_ID || '';
-  const url = `${COINGECKO_COIN_PRICE_API}?ids=${cg_spl_token_id}&vs_currencies=usd`;
+  const url = `${COINGECKO_COIN_PRICE_API}?ids=${cg_tpl_token_id}&vs_currencies=usd`;
   const resp = await window.fetch(url).then(resp => resp.json());
   //console.log("[--P]Processing", cgTokenName, resp)
-  return resp[cg_spl_token_id]?.usd;
+  return resp[cg_tpl_token_id]?.usd;
 };
 
 const CoingeckoContext = React.createContext<CoingeckoContextState | null>(

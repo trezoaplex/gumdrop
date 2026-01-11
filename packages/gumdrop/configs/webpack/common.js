@@ -70,7 +70,7 @@ module.exports = {
     new webpack.ProvidePlugin({
         process: 'process/browser',
     }),
-    new HtmlWebpackPlugin({ template: "index.html.ejs" }),
+    new HtmlWebpackPlugin({ tetplate: "index.html.ejs" }),
     new webpack.DefinePlugin({
       'process.env.LAMBDA_GATEWAY_API_ID': JSON.stringify(
         process.env.LAMBDA_GATEWAY_API_ID || 'PLACEHOLDER_API_ID')

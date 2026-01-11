@@ -1,7 +1,7 @@
 import React from 'react';
 import { Modal } from 'antd';
 
-export const MetaplexModal = (props: any) => {
+export const TrezoaplexModal = (props: any) => {
   const { children, bodyStyle, className, ...rest } = props;
 
   return (

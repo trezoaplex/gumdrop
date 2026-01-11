@@ -7,5 +7,5 @@
 echo 'REACT_APP_WEB_HOME="/gumdrop"' > .env
 ```
 
-See the [Metaplex Docs](https://docs.metaplex.com/airdrops/create-gumdrop) and the
-[About page](https://gumdrop.metaplex.com/) for more information.
+See the [Trezoaplex Docs](https://docs.trezoaplex.com/airdrops/create-gumdrop) and the
+[About page](https://gumdrop.trezoaplex.com/) for more information.

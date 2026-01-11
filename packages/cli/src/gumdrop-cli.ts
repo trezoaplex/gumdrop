@@ -9,7 +9,7 @@ import {
   CreateContactListCommand,
   GetContactCommand,
 } from '@aws-sdk/client-sesv2';
-import * as anchor from '@project-serum/anchor';
+import * as trezoa from '@trezoa-serum/trezoa';
 import * as discord from 'discord.js';
 import {
   Commitment,
@@ -19,7 +19,7 @@ import {
   SystemProgram,
   Transaction,
   TransactionInstruction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import BN from 'bn.js';
 import * as crypto from 'crypto';
 
@@ -95,16 +95,16 @@ programCommand('create')
   .option(
     '--host <string>',
     'Website to claim gumdrop',
-    'https://gumdrop.metaplex.com/',
+    'https://gumdrop.trezoaplex.com/',
   )
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   .action(async (options, cmd) => {
     log.info(`Parsed options:`, options);
 
     const wallet = loadWalletKey(options.keypair);
-    const connection = new anchor.web3.Connection(
+    const connection = new trezoa.web3.Connection(
       //@ts-ignore
-      options.rpcUrl || anchor.web3.clusterApiUrl(options.env),
+      options.rpcUrl || trezoa.web3.clusterApiUrl(options.env),
     );
 
     const getTemporalSigner = auth => {
@@ -176,7 +176,7 @@ programCommand('create')
               accessKeyId: options.awsAccessKeyId,
               secretAccessKey: options.awsSecretAccessKey,
             },
-            'santa@aws.metaplex.com',
+            'santa@aws.trezoaplex.com',
             claimants,
             dropInfo,
           );
@@ -304,7 +304,7 @@ programCommand('create')
     } else {
       console.log(
         'gumdrop creation succeeded',
-        `https://explorer.solana.com/tx/${createResult.txid}?cluster=${options.env}`,
+        `https://explorer.trezoa.com/tx/${createResult.txid}?cluster=${options.env}`,
       );
     }
 
@@ -330,9 +330,9 @@ programCommand('close')
 
     const wallet = loadWalletKey(options.keypair);
     const base = loadWalletKey(options.base);
-    const connection = new anchor.web3.Connection(
+    const connection = new trezoa.web3.Connection(
       //@ts-ignore
-      options.rpcUrl || anchor.web3.clusterApiUrl(options.env),
+      options.rpcUrl || trezoa.web3.clusterApiUrl(options.env),
     );
 
     switch (options.claimIntegration) {
@@ -389,7 +389,7 @@ programCommand('close')
     } else {
       console.log(
         'gumdrop close succeeded',
-        `https://explorer.solana.com/tx/${closeResult.txid}?cluster=${options.env}`,
+        `https://explorer.trezoa.com/tx/${closeResult.txid}?cluster=${options.env}`,
       );
     }
   });
@@ -452,7 +452,7 @@ programCommand('recover_update_authority')
     } else {
       console.log(
         'gumdrop recover succeeded',
-        `https://explorer.solana.com/tx/${recoverResult.txid}?cluster=${options.env}`,
+        `https://explorer.trezoa.com/tx/${recoverResult.txid}?cluster=${options.env}`,
       );
     }
   });
@@ -534,9 +534,9 @@ programCommand('fetch_program')
   .action(async options => {
     log.info(`Parsed options:`, options);
 
-    const connection = new anchor.web3.Connection(
+    const connection = new trezoa.web3.Connection(
       //@ts-ignore
-      options.rpcUrl || anchor.web3.clusterApiUrl(options.env),
+      options.rpcUrl || trezoa.web3.clusterApiUrl(options.env),
     );
 
     const programPointer = await connection.getAccountInfo(
@@ -591,12 +591,12 @@ function programCommand(name: string) {
     .command(name)
     .option(
       '-e, --env <string>',
-      'Solana cluster env name',
+      'Trezoa cluster env name',
       'devnet', //mainnet-beta, testnet, devnet
     )
     .option(
       '-k, --keypair <path>',
-      `Solana wallet location`,
+      `Trezoa wallet location`,
       '--keypair not provided',
     )
     .option('-r, --rpc-url <string>', 'Custom rpc url')

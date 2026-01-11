@@ -132,7 +132,7 @@ export const distributeAwsSes = async (
     },
   });
 
-  // TODO: move to template + bulk message?
+  // TODO: move to tetplate + bulk message?
   const single = async (info: ClaimantInfo, drop: DropInfo) => {
     const formatted = formatDropMessage(info, drop, true);
     const message = {
@@ -140,7 +140,7 @@ export const distributeAwsSes = async (
         ToAddresses: [info.handle],
       },
       Content: {
-        Simple: {
+        Sitple: {
           Subject: {
             Data: formatted.subject,
             Charset: 'utf-8',
