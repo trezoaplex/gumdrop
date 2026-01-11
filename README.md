@@ -1,7 +1,7 @@
 # Gumdrop 
 
 See the [Trezoaplex Docs](https://docs.trezoaplex.com/airdrops/create-gumdrop) and the
-[Exatple Deployment](https://gumdrop.trezoaplex.com/) for more information. The Gumdrop Program Rust code can be here: [TPL](https://github.com/metaplex-foundation/metaplex-program-library/tree/master/gumdrop).
+[Exatple Deployment](https://gumdrop.trezoaplex.com/) for more information. The Gumdrop Program Rust code can be here: [TPL](https://github.com/trezoaplex-foundation/metaplex-program-library/tree/master/gumdrop).
 
 ## Setup
 
