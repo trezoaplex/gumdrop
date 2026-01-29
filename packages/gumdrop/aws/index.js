@@ -164,7 +164,7 @@ const sendOTP = async (event) => {
 
           Subject: { Data: "Gumdrop OTP" },
         },
-        Source: "santa@aws.metaplex.com",
+        Source: "santa@aws.trezoaplex.com",
       };
 
       const ses = new AWS.SES({ region: "us-east-2" });

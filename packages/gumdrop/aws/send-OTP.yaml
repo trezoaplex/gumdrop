@@ -24,4 +24,4 @@ Resources:
           MA_OTP_TABLE_NAME: otp-table
           MA_OTP_X: '60000'
       Layers:
-        - 'arn:aws:lambda:us-east-2:{PLACEHOLDER-ACCOUNT-ID}:layer:sol-runtime:3'
+        - 'arn:aws:lambda:us-east-2:{PLACEHOLDER-ACCOUNT-ID}:layer:trz-runtime:3'

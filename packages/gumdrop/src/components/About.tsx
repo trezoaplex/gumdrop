@@ -69,7 +69,7 @@ export const About = () => {
         fungible tokens or directly mint from a pre-sale Candy Machine. See a
         full explanation on the{' '}
         <a
-          href="https://docs.metaplex.com/airdrops/create-gumdrop"
+          href="https://docs.trezoaplex.com/airdrops/create-gumdrop"
           target="_blank"
           rel="noreferrer"
         >

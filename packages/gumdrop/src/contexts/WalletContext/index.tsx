@@ -65,7 +65,7 @@ export const WalletModal: FC = () => {
       </span>
 
       <Button
-        className="phantom-button metaplex-button"
+        className="phantom-button trezoaplex-button"
         onClick={() => {
           console.log(phatomWallet.name);
           select(phatomWallet.name);
@@ -82,7 +82,7 @@ export const WalletModal: FC = () => {
           return (
             <Button
               key={idx}
-              className="metaplex-button w100"
+              className="trezoaplex-button w100"
               style={{
                 marginBottom: 5,
               }}
