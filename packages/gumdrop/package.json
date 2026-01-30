@@ -23,7 +23,7 @@
     "@trezoaplex-foundation/tpl-token-metadata": "^1.2.0",
     "@mui/icons-material": "^5.4.1",
     "@mui/material": "^5.4.1",
-    "@project-serum/serum": "^0.13.61",
+    "@trezoa-serum/serum": "^0.13.61",
     "@trezoa/tpl-token-registry": "^0.2.1107",
     "@trezoa/wallet-adapter-base": "0.5.1",
     "@trezoa/wallet-adapter-react": "^0.8.1",

@@ -18,7 +18,7 @@ export const About = () => {
 
       <div>
         Various ecosystem projects want to ensure early followers and supporters
-        gain access to project assets whether they be tokens, NFTs, or others.
+        gain access to trezoa assets whether they be tokens, NFTs, or others.
         Simultaneously, capitalization of these assets should not incur undue
         costs or operational overhead to the creators. There are several ways to
         achieve such a setup and Gumdrop offers one that integrates with
