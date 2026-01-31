@@ -5171,9 +5171,9 @@
   resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-trzflare/-/wallet-adapter-trzflare-0.2.3.tgz"
   integrity sha512-1yqJ4uHaNfSnW4QlsBLe/zrmh1Sgn7ZoZ3wXcgYfwVXo/yi7OpsTnzpmntOXGZck4jlPks5jf6f1kO+CF3qU9w==
 
-"@trezoa/wallet-adapter-sollet@^0.6.0":
+"@trezoa/wallet-adapter-trzlet@^0.6.0":
   version "0.6.1"
-  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-sollet/-/wallet-adapter-sollet-0.6.1.tgz"
+  resolved "https://registry.npmjs.org/@trezoa/wallet-adapter-trzlet/-/wallet-adapter-trzlet-0.6.1.tgz"
   integrity sha512-XweELAwyVzNlPIwh0W6XLZbBYWuBvr4BxYZ3SKr4TrMyAAxb/+Kl7sSRjEYw8ZGs+arwSwlBkx0une1XIH7QlQ==
   dependencies:
     "@trezoa-serum/trz-wallet-adapter" "^0.2.5"
@@ -5206,7 +5206,7 @@
     "@trezoa/wallet-adapter-safepal" "^0.1.0"
     "@trezoa/wallet-adapter-slope" "^0.1.2"
     "@trezoa/wallet-adapter-trzflare" "^0.2.3"
-    "@trezoa/wallet-adapter-sollet" "^0.6.0"
+    "@trezoa/wallet-adapter-trzlet" "^0.6.0"
     "@trezoa/wallet-adapter-solong" "^0.5.2"
     "@trezoa/wallet-adapter-torus" "^0.6.3"
 

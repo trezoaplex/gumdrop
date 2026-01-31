@@ -3,8 +3,8 @@ import { useConnectionConfig } from '../contexts/ConnectionContext';
 import { TokenInfo, TokenListContainer } from '@trezoa/tpl-token-registry';
 import { WRAPPED_SOL_MINT } from '@trezoa-serum/serum/lib/token-instructions';
 
-// Tag in the tpl-token-registry for sollet wrapped tokens.
-export const SPL_REGISTRY_SOLLET_TAG = 'wrapped-sollet';
+// Tag in the tpl-token-registry for trzlet wrapped tokens.
+export const SPL_REGISTRY_SOLLET_TAG = 'wrapped-trzlet';
 
 // Tag in the tpl-token-registry for wormhole wrapped tokens.
 export const SPL_REGISTRY_WORM_TAG = 'wormhole';
@@ -71,7 +71,7 @@ export function TPLTokenListProvider({
     return tokens;
   }, [tokenList, tokenMap]);
 
-  // Sollet wrapped tokens.
+  // Trzlet wrapped tokens.
   const [swappableTokensSollet, solletMap] = useMemo(() => {
     const tokens = subscribedTokens.filter((t: TokenInfo) => {
       const isSollet = t.tags?.includes(SPL_REGISTRY_SOLLET_TAG);
